@@ -1,5 +1,5 @@
 {
-  "$schema": "https://package-health-analyzer.onrender.com/schema.json",
+  "$schema": "https://package-health-analyzer.686f6c61.dev/schema.json",
 
   "_comment_projectType": "Available types: 'commercial', 'saas', 'open-source', 'personal', 'internal', 'library', 'startup', 'government', 'educational', 'custom'",
   "_comment_projectType_details": "commercial=strict GPL blocking, saas=AGPL warnings, open-source=permissive, personal=relaxed, internal=enterprise tools, library=distribution-focused, startup=balanced, government=regulatory, educational=learning, custom=fully customizable",

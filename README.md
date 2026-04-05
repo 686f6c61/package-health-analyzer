@@ -6,7 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Tests](https://img.shields.io/badge/tests-98%25%20coverage-brightgreen.svg)](https://github.com/686f6c61/package-health-analyzer)
 
-[**Live Demo**](https://package-health-analyzer.onrender.com) | [**Complete Documentation**](https://package-health-analyzer.onrender.com) | [NPM Package](https://www.npmjs.com/package/package-health-analyzer)
+[**Live Demo**](https://package-health-analyzer.686f6c61.dev) | [**Complete Documentation**](https://package-health-analyzer.686f6c61.dev) | [NPM Package](https://www.npmjs.com/package/package-health-analyzer)
 
 ## The problem
 
@@ -57,7 +57,7 @@ npx package-health-analyzer check moment
 npx package-health-analyzer init
 ```
 
-**For detailed guides, examples, and use cases, visit the complete documentation at [package-health-analyzer.onrender.com](https://package-health-analyzer.onrender.com)**
+**For detailed guides, examples, and use cases, visit the complete documentation at [package-health-analyzer.686f6c61.dev](https://package-health-analyzer.686f6c61.dev)**
 
 ## How it works
 
@@ -505,7 +505,7 @@ package-health-analyzer generate-notice --no-transitive
 
 ---
 
-**For complete command reference with detailed examples, visit [package-health-analyzer.onrender.com](https://package-health-analyzer.onrender.com)**
+**For complete command reference with detailed examples, visit [package-health-analyzer.686f6c61.dev](https://package-health-analyzer.686f6c61.dev)**
 
 ---
 
@@ -742,7 +742,7 @@ Define which licenses are allowed, denied, or require review.
 
 **For a complete list of license identifiers with exact SPDX names to copy/paste, see [LICENSES-REFERENCE.md](LICENSES-REFERENCE.md)**
 
-**For interactive license guide with detailed examples and project-specific recommendations, visit [package-health-analyzer.onrender.com](https://package-health-analyzer.onrender.com)**
+**For interactive license guide with detailed examples and project-specific recommendations, visit [package-health-analyzer.686f6c61.dev](https://package-health-analyzer.686f6c61.dev)**
 
 ---
 
@@ -784,7 +784,7 @@ Configure the 0-100 health score system for each dependency.
 
 **For complete details on the scoring formula and how each dimension is calculated, see [SCORING-ALGORITHM.md](SCORING-ALGORITHM.md)**
 
-**For interactive scoring calculator and customization examples, visit [package-health-analyzer.onrender.com](https://package-health-analyzer.onrender.com)**
+**For interactive scoring calculator and customization examples, visit [package-health-analyzer.686f6c61.dev](https://package-health-analyzer.686f6c61.dev)**
 
 ---
 
@@ -934,7 +934,7 @@ Used for CI/CD integration to control build failures.
 
 ---
 
-**For comprehensive configuration guide with interactive examples and project-type specific recommendations, visit [package-health-analyzer.onrender.com](https://package-health-analyzer.onrender.com)**
+**For comprehensive configuration guide with interactive examples and project-type specific recommendations, visit [package-health-analyzer.686f6c61.dev](https://package-health-analyzer.686f6c61.dev)**
 
 ---
 
@@ -1014,7 +1014,7 @@ jobs:
           path: dep-health-report.json
 ```
 
-**For complete CI/CD integration guides including GitLab CI, CircleCI, and Jenkins, visit [package-health-analyzer.onrender.com](https://package-health-analyzer.onrender.com)**
+**For complete CI/CD integration guides including GitLab CI, CircleCI, and Jenkins, visit [package-health-analyzer.686f6c61.dev](https://package-health-analyzer.686f6c61.dev)**
 
 ### Exit codes
 
@@ -1045,7 +1045,7 @@ The tool supports multiple output formats that can be configured via `--json`, `
 - [examples/express-project-outputs/scan-output-sbom.json](examples/express-project-outputs/scan-output-sbom.json) - SPDX SBOM format
 - [examples/express-project-outputs/scan-output.sarif](examples/express-project-outputs/scan-output.sarif) - SARIF 2.1.0 for GitHub Code Scanning
 
-**For live examples and downloadable sample outputs in all formats, visit [package-health-analyzer.onrender.com](https://package-health-analyzer.onrender.com)**
+**For live examples and downloadable sample outputs in all formats, visit [package-health-analyzer.686f6c61.dev](https://package-health-analyzer.686f6c61.dev)**
 
 ### Important Distinction: Output Formats vs NOTICE.txt
 

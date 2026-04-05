@@ -6,7 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Tests](https://img.shields.io/badge/tests-98%25%20coverage-brightgreen.svg)](https://github.com/686f6c61/package-health-analyzer)
 
-[**Live Demo**](https://package-health-analyzer.onrender.com) | [NPM Package](https://www.npmjs.com/package/package-health-analyzer)
+[**Live Demo**](https://package-health-analyzer.686f6c61.dev) | [NPM Package](https://www.npmjs.com/package/package-health-analyzer)
 
 ## The problem
 

@@ -268,7 +268,7 @@ export const Documentation = () => {
               </p>
               <pre className="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto text-sm">
                 <code>{`{
-  "$schema": "https://package-health-analyzer.onrender.com/schema.json",
+  "$schema": "https://package-health-analyzer.686f6c61.dev/schema.json",
   "projectType": "commercial",
   "age": {
     "warn": "2y",

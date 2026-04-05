@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.0.3] - 2026-04-06
+
+### Changed
+
+- Migrated landing page and documentation URLs from Render to self-hosted infrastructure (package-health-analyzer.686f6c61.dev)
+
 ## [2.0.2] - 2025-12-14
 
 ### Fixed

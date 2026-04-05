@@ -572,7 +572,7 @@ npx package-health-analyzer init
 
 ## Getting Help
 
-- **Documentation**: https://package-health-analyzer.onrender.com
+- **Documentation**: https://package-health-analyzer.686f6c61.dev
 - **GitHub Issues**: https://github.com/686f6c61/package-health-analyzer/issues
 - **NPM Package**: https://www.npmjs.com/package/package-health-analyzer
 
