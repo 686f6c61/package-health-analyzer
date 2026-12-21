@@ -1652,9 +1652,9 @@ done`}</code>
             </p>
           </div>
 
-          <div className="grid lg:grid-cols-4 gap-8">
+          <div className="grid grid-cols-1 lg:grid-cols-4 gap-8">
             {/* Sidebar Navigation */}
-            <div className="lg:col-span-1">
+            <div className="min-w-0 lg:col-span-1">
               <div className="bg-white dark:bg-gray-800 rounded-xl shadow-lg border border-gray-200 dark:border-gray-700 sticky top-4">
                 <nav className="p-4 space-y-1">
                   {sections.map((section) => {
@@ -1679,7 +1679,7 @@ done`}</code>
             </div>
 
             {/* Content Area */}
-            <div className="lg:col-span-3">
+            <div className="min-w-0 lg:col-span-3">
               <div className="bg-white dark:bg-gray-800 rounded-xl shadow-lg border border-gray-200 dark:border-gray-700">
                 <div className="p-8">
                   <div className="flex items-center gap-3 mb-8">

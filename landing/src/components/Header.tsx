@@ -23,7 +23,7 @@ export const Header = () => {
                 className="w-8 h-8"
               />
             </div>
-            <span className="font-bold text-xl text-gray-900 dark:text-white">
+            <span className="font-bold text-sm sm:text-xl text-gray-900 dark:text-white">
               package-health-analyzer
             </span>
           </div>
@@ -66,7 +66,7 @@ export const Header = () => {
             </a>
           </div>
 
-          <div className="flex items-center space-x-4">
+          <div className="flex items-center space-x-2 sm:space-x-4">
             <button
               onClick={toggleTheme}
               className="p-2 rounded-lg bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors"
