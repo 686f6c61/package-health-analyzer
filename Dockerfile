@@ -10,7 +10,7 @@ RUN npm ci
 COPY landing/ .
 RUN npm run build
 
-FROM nginxinc/nginx-unprivileged:alpine
+FROM nginx/nginx-unprivileged:alpine
 USER root
 COPY --from=build /app/landing/dist /usr/share/nginx/html
 COPY nginx/default.conf /etc/nginx/conf.d/default.conf
