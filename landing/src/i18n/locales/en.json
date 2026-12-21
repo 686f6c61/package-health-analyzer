@@ -2,7 +2,7 @@
   "nav": {
     "home": "Home",
     "documentation": "Documentation",
-    "liveReport": "Live Demo",
+    "liveReport": "Sample report",
     "github": "GitHub"
   },
   "hero": {
@@ -80,6 +80,9 @@
     "description": "Install globally via npm or use npx to run without installation"
   },
   "liveReport": {
+    "sampleTitle": "Sample dependency report",
+    "sampleSubtitle": "Express.js API sample",
+    "sampleDescription": "This static illustration shows how the CLI presents scores, direct and transitive dependencies, and advisory counts. It does not scan your project or reflect current package versions or advisories.",
     "title": "Live Demo",
     "subtitle": "Example analysis of this landing page's dependencies",
     "description": "This is a demonstration of the analysis output. The actual tool generates reports in multiple formats:",

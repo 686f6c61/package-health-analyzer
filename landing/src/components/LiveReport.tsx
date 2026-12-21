@@ -1,4 +1,3 @@
-import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { FiCheckCircle, FiAlertCircle, FiInfo, FiPackage, FiTerminal, FiCode, FiFileText, FiShield, FiLayers } from 'react-icons/fi';
 
@@ -13,139 +12,131 @@ interface DependencyReport {
   depth?: number;
 }
 
+const dependencies: DependencyReport[] = [
+  {
+    package: 'express',
+    version: '5.2.1',
+    license: 'MIT',
+    age: '3 days',
+    score: 95,
+    status: 'ok',
+    vulnerabilities: 0,
+    depth: 0,
+  },
+  {
+    package: 'body-parser',
+    version: '2.2.1',
+    license: 'MIT',
+    age: '1 week',
+    score: 95,
+    status: 'ok',
+    vulnerabilities: 0,
+    depth: 0,
+  },
+  {
+    package: 'cookie-parser',
+    version: '1.4.7',
+    license: 'MIT',
+    age: '1 year 2 months',
+    score: 80,
+    status: 'ok',
+    vulnerabilities: 0,
+    depth: 0,
+  },
+  {
+    package: 'moment',
+    version: '2.29.4',
+    license: 'MIT',
+    age: '2 years',
+    score: 72,
+    status: 'warning',
+    vulnerabilities: 0,
+    depth: 0,
+  },
+  {
+    package: 'lodash',
+    version: '4.17.21',
+    license: 'MIT',
+    age: '3 years',
+    score: 88,
+    status: 'ok',
+    vulnerabilities: 0,
+    depth: 0,
+  },
+  {
+    package: 'dotenv',
+    version: '16.4.7',
+    license: 'BSD-2-Clause',
+    age: '12 days',
+    score: 94,
+    status: 'ok',
+    vulnerabilities: 0,
+    depth: 0,
+  },
+  {
+    package: 'cors',
+    version: '2.8.5',
+    license: 'MIT',
+    age: '6 years',
+    score: 68,
+    status: 'warning',
+    vulnerabilities: 0,
+    depth: 0,
+  },
+  {
+    package: 'express-validator',
+    version: '7.2.1',
+    license: 'MIT',
+    age: '6 months',
+    score: 91,
+    status: 'ok',
+    vulnerabilities: 0,
+    depth: 0,
+  },
+  {
+    package: 'morgan',
+    version: '1.10.0',
+    license: 'MIT',
+    age: '4 years',
+    score: 75,
+    status: 'ok',
+    vulnerabilities: 0,
+    depth: 0,
+  },
+  {
+    package: 'validator',
+    version: '13.12.0',
+    license: 'MIT',
+    age: '10 months',
+    score: 90,
+    status: 'ok',
+    vulnerabilities: 0,
+    depth: 1,
+  },
+  {
+    package: 'on-finished',
+    version: '2.4.1',
+    license: 'MIT',
+    age: '1 year',
+    score: 86,
+    status: 'ok',
+    vulnerabilities: 0,
+    depth: 1,
+  },
+  {
+    package: 'accepts',
+    version: '2.2.1',
+    license: 'MIT',
+    age: '6 months',
+    score: 91,
+    status: 'ok',
+    vulnerabilities: 0,
+    depth: 1,
+  },
+];
+
 export const LiveReport = () => {
   const { t } = useTranslation();
-  const [loading, setLoading] = useState(true);
-  const [dependencies, setDependencies] = useState<DependencyReport[]>([]);
-
-  useEffect(() => {
-    // Simulate loading
-    setTimeout(() => {
-      setDependencies([
-        {
-          package: 'express',
-          version: '5.2.1',
-          license: 'MIT',
-          age: '3 days',
-          score: 95,
-          status: 'ok',
-          vulnerabilities: 0,
-          depth: 0,
-        },
-        {
-          package: 'body-parser',
-          version: '2.2.1',
-          license: 'MIT',
-          age: '1 week',
-          score: 95,
-          status: 'ok',
-          vulnerabilities: 0,
-          depth: 0,
-        },
-        {
-          package: 'cookie-parser',
-          version: '1.4.7',
-          license: 'MIT',
-          age: '1 year 2 months',
-          score: 80,
-          status: 'ok',
-          vulnerabilities: 0,
-          depth: 0,
-        },
-        {
-          package: 'moment',
-          version: '2.29.4',
-          license: 'MIT',
-          age: '2 years',
-          score: 72,
-          status: 'warning',
-          vulnerabilities: 0,
-          depth: 0,
-        },
-        {
-          package: 'lodash',
-          version: '4.17.21',
-          license: 'MIT',
-          age: '3 years',
-          score: 88,
-          status: 'ok',
-          vulnerabilities: 0,
-          depth: 0,
-        },
-        {
-          package: 'dotenv',
-          version: '16.4.7',
-          license: 'BSD-2-Clause',
-          age: '12 days',
-          score: 94,
-          status: 'ok',
-          vulnerabilities: 0,
-          depth: 0,
-        },
-        {
-          package: 'cors',
-          version: '2.8.5',
-          license: 'MIT',
-          age: '6 years',
-          score: 68,
-          status: 'warning',
-          vulnerabilities: 0,
-          depth: 0,
-        },
-        {
-          package: 'express-validator',
-          version: '7.2.1',
-          license: 'MIT',
-          age: '6 months',
-          score: 91,
-          status: 'ok',
-          vulnerabilities: 0,
-          depth: 0,
-        },
-        {
-          package: 'morgan',
-          version: '1.10.0',
-          license: 'MIT',
-          age: '4 years',
-          score: 75,
-          status: 'ok',
-          vulnerabilities: 0,
-          depth: 0,
-        },
-        {
-          package: 'validator',
-          version: '13.12.0',
-          license: 'MIT',
-          age: '10 months',
-          score: 90,
-          status: 'ok',
-          vulnerabilities: 0,
-          depth: 1,
-        },
-        {
-          package: 'on-finished',
-          version: '2.4.1',
-          license: 'MIT',
-          age: '1 year',
-          score: 86,
-          status: 'ok',
-          vulnerabilities: 0,
-          depth: 1,
-        },
-        {
-          package: 'accepts',
-          version: '2.2.1',
-          license: 'MIT',
-          age: '6 months',
-          score: 91,
-          status: 'ok',
-          vulnerabilities: 0,
-          depth: 1,
-        },
-      ]);
-      setLoading(false);
-    }, 1500);
-  }, []);
 
   const getStatusIcon = (status: string) => {
     switch (status) {
@@ -178,15 +169,13 @@ export const LiveReport = () => {
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold text-gray-900 dark:text-white mb-4">
-              Live Demo - Real Analysis Output
+              {t('liveReport.sampleTitle')}
             </h2>
             <p className="text-lg text-gray-600 dark:text-gray-400 mb-4">
-              Example analysis of an Express.js API project dependencies
+              {t('liveReport.sampleSubtitle')}
             </p>
             <p className="text-base text-gray-700 dark:text-gray-300 mb-6 max-w-4xl mx-auto">
-              This demonstration shows the actual output format generated by package-health-analyzer v2.0.
-              The tool analyzes 12 dependencies (9 direct + 3 transitive) from an Express API project,
-              evaluating health scores, detecting outdated packages, and tracking the full dependency tree with depth indicators.
+              {t('liveReport.sampleDescription')}
             </p>
             <div className="inline-flex items-center gap-2 px-4 py-2 bg-blue-100 dark:bg-blue-900/30 rounded-lg text-blue-700 dark:text-blue-300 text-sm mb-6">
               <FiLayers className="w-4 h-4" />
@@ -246,12 +235,7 @@ export const LiveReport = () => {
             </div>
           </div>
 
-          {loading ? (
-            <div className="text-center py-12">
-              <div className="animate-spin w-16 h-16 border-4 border-primary-500 border-t-transparent rounded-full mx-auto mb-4"></div>
-              <p className="text-gray-600 dark:text-gray-400">{t('liveReport.analyzing')}</p>
-            </div>
-          ) : (
+
             <>
               <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
                 <div className="bg-gradient-to-br from-primary-50 to-primary-100 dark:from-primary-900/20 dark:to-primary-800/20 p-6 rounded-xl border border-primary-200 dark:border-primary-800">
@@ -401,17 +385,17 @@ export const LiveReport = () => {
                     <FiInfo className="w-5 h-5 text-blue-600 dark:text-blue-400 mt-0.5 flex-shrink-0" />
                     <div>
                       <h4 className="font-semibold text-blue-900 dark:text-blue-100 mb-2">
-                        Real Project Data
+                        Reading the example
                       </h4>
                       <p className="text-sm text-blue-800 dark:text-blue-200">
-                        This example is based on a real Express.js API project scan. Notice how <code className="bg-blue-100 dark:bg-blue-900 px-1 rounded">moment</code> (score 72) and <code className="bg-blue-100 dark:bg-blue-900 px-1 rounded">cors</code> (score 68) show warnings due to age (2+ and 6+ years without updates). The tool would recommend migrating <code className="bg-blue-100 dark:bg-blue-900 px-1 rounded">moment</code> to modern alternatives like <code className="bg-blue-100 dark:bg-blue-900 px-1 rounded">date-fns</code> or <code className="bg-blue-100 dark:bg-blue-900 px-1 rounded">dayjs</code>.
+                        The values below illustrate how the health scores and age indicators are read. Notice how <code className="bg-blue-100 dark:bg-blue-900 px-1 rounded">moment</code> (score 72) and <code className="bg-blue-100 dark:bg-blue-900 px-1 rounded">cors</code> (score 68) show warnings due to age (2+ and 6+ years without updates). The tool would recommend migrating <code className="bg-blue-100 dark:bg-blue-900 px-1 rounded">moment</code> to modern alternatives like <code className="bg-blue-100 dark:bg-blue-900 px-1 rounded">date-fns</code> or <code className="bg-blue-100 dark:bg-blue-900 px-1 rounded">dayjs</code>.
                       </p>
                     </div>
                   </div>
                 </div>
               </div>
             </>
-          )}
+
         </div>
       </div>
     </section>

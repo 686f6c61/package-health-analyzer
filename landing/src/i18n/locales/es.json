@@ -2,7 +2,7 @@
   "nav": {
     "home": "Inicio",
     "documentation": "Documentación",
-    "liveReport": "Demo en Vivo",
+    "liveReport": "Informe de ejemplo",
     "github": "GitHub"
   },
   "hero": {
@@ -80,6 +80,9 @@
     "description": "Instala globalmente vía npm o usa npx para ejecutar sin instalación"
   },
   "liveReport": {
+    "sampleTitle": "Ejemplo de informe de dependencias",
+    "sampleSubtitle": "Ejemplo de una API de Express.js",
+    "sampleDescription": "Este ejemplo fijo ilustra cómo muestra la CLI las puntuaciones, las dependencias directas y transitivas y los avisos. No escanea tu proyecto ni refleja versiones o avisos actuales.",
     "title": "Demo en Vivo",
     "subtitle": "Ejemplo de análisis de las dependencias de esta landing page",
     "description": "Esta es una demostración del análisis. La herramienta real genera informes en múltiples formatos:",
