@@ -10,8 +10,13 @@ RUN npm ci
 COPY landing/ .
 RUN npm run build
 
-FROM nginx:alpine
+FROM nginxinc/nginx-unprivileged:alpine
+USER root
 COPY --from=build /app/landing/dist /usr/share/nginx/html
-RUN printf 'server {\n  listen 80;\n  server_name _;\n  root /usr/share/nginx/html;\n  index index.html;\n  server_tokens off;\n  gzip on;\n  gzip_types text/plain text/css application/json application/javascript text/xml application/xml text/javascript image/svg+xml;\n  location / {\n    try_files $uri $uri/ /index.html;\n  }\n  add_header X-Frame-Options "SAMEORIGIN" always;\n  add_header X-Content-Type-Options "nosniff" always;\n}\n' > /etc/nginx/conf.d/default.conf
-EXPOSE 80
+COPY nginx/default.conf /etc/nginx/conf.d/default.conf
+RUN chown -R nginx:nginx /usr/share/nginx/html /etc/nginx/conf.d/default.conf \
+    && chmod -R a+rX /usr/share/nginx/html \
+    && chmod a+r /etc/nginx/conf.d/default.conf
+USER nginx
+EXPOSE 8080
 CMD ["nginx", "-g", "daemon off;"]
